@@ -1,0 +1,7 @@
+# written when the notebook runs
+results/cache/
+results/quick/
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
