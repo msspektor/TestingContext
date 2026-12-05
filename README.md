@@ -2,7 +2,7 @@
 
 This project accompanies the manuscript:
 
-Kellen, D. & Spektor, M. S. (2026). Defining and Testing Context Effects. 
+Kellen, D., & Spektor, M. S. (2026). Defining and Testing Context Effects. *PsyArXiv*. https://doi.org/10.31234/d25t9
 
 ## Structure
 
